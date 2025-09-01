@@ -16,13 +16,15 @@ function App() {
 
   return (
     <>
-      {
-        data.map((item)=>(
-          <Shofiul items={item}></Shofiul>
+      <div className="parents">
+        {
+          data.slice(0, 8).map((item) => (
+            <Shofiul key={item.id} items={item}></Shofiul>
 
-        ))
+          ))
 
-      }
+        }
+      </div>
 
     </>
   )

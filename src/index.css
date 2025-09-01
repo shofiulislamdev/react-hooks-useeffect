@@ -1,8 +1,15 @@
 .bg{
   background-color: aqua;
-  width: 800px;
-  margin: 0 auto;
+  width: 400px;
   padding-left: 50px;
   border-radius: 20px;
   
 }
+
+.parents {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 20px;       
+  justify-content: center; 
+}
+
